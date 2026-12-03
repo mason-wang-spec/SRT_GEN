@@ -23,7 +23,7 @@
 
 ## 下载安装（发行版）
 
-到 [Releases](https://github.com/wangyaominde/SRT_GEN/releases) 下载对应平台的压缩包：
+到 [Releases](https://github.com/mason-wang-spec/SRT_GEN/releases) 下载对应平台的压缩包：
 
 - **Windows**：`SRT_gen-windows-x64.zip` → 解压后运行文件夹内的 `SRT_gen.exe`
 - **macOS（Apple Silicon）**：`SRT_gen-macos-arm64.zip` → 解压得到 `SRT_gen.app`
@@ -54,7 +54,7 @@ xattr -cr /路径/SRT_gen.app
 ## 从源码运行
 
 ```bash
-git clone https://github.com/wangyaominde/SRT_GEN.git
+git clone https://github.com/mason-wang-spec/SRT_GEN.git
 cd SRT_GEN
 python3 -m pip install -U pip
 python3 -m pip install -r requirements.txt
